@@ -3,6 +3,15 @@
 [![License](https://img.shields.io/github/license/mrkhachaturov/orca-server)](https://github.com/mrkhachaturov/orca-server/blob/main/LICENSE)
 [![Latest release](https://img.shields.io/github/v/release/mrkhachaturov/orca-server)](https://github.com/mrkhachaturov/orca-server/releases/latest)
 
+> [!NOTE]
+> **This project is archived and no longer maintained.**
+>
+> orca-server was built on the expectation that Orca would grow its web client alongside the
+> desktop app. Upstream has gone a different way — desktop, mobile and a headless server without
+> the web client — so a patch series chasing that direction is no longer relevant.
+>
+> Thanks to the [Orca](https://github.com/stablyai/orca) team for the project this was built on.
+
 Run full [Orca](https://github.com/stablyai/orca) capabilities from the browser.
 
 ## Highlights
